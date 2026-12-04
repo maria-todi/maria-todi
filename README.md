@@ -1,134 +1,153 @@
-[English](README.md) | [Русский](README.ru.md)
+[English](README.en.md)
 
-# Maria | UX Designer
+# Мария Евтодиева
 
-### UX Designer · Fintech · Digital Products
+**Продуктовый дизайнер в maib**
 
-I design intuitive, accessible, and trustworthy digital experiences for financial products. My focus is on simplifying complex user journeys and making financial services more human-centered.
+Проектирую банковские цифровые продукты: от продуктовой гипотезы и пользовательского сценария до дизайн-системы, тестирования и передачи в разработку.
 
----
+## UX-кейсы — TL;DR
 
-## About Me
-
-I’m a UX Designer interested in creating meaningful digital experiences in the fintech domain.
-
-My design approach combines user-centered thinking, research, interaction design, and a strong focus on usability. I believe that great financial products should be clear, transparent, accessible, and easy to use.
-
-- **Focus:** UX/UI Design, Fintech, Digital Banking, Payments
-- **Interests:** UX Research, Interaction Design, Information Architecture, Design Systems
-- **Currently working on:** [Your current project]
-- **Currently learning:** [Your current learning focus]
-- **Open to:** [Collaboration / Job opportunities]
-- **Contact:** [Your email]
+| #  | Кейс                           | Бизнес-задача                                                                                                           | Дизайн-задача                                                                                        | Результат                                                                                     |
+| -- | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| 01 | **Персонализация предложений** | Повысить релевантность предложений и вероятность взаимодействия с ними.                                                 | Создать масштабируемую систему персонализированных промо-композиций, отличимую от обычной рекламы.   | Универсальная система компонентов и правил сборки предложений с учётом вариативного контента. |
+| 02 | **Геймификация 11.11**         | Увеличить GMV партнёров, подключённых через maib, и комиссионный доход банка.                                           | Адаптировать игровую механику под DS maib и связать игровое действие с покупками у партнёров.        | Игровой сценарий для промо-кампании 11.11 с бизнес-метрикой GMV.                              |
+| 03 | **Релиз mia**                  | Выполнить законодательное требование о доступности кнопки mia, не создавая избыточной стимуляции использования сервиса. | Найти баланс между обязательной видимостью, иерархией интерфейса и основными банковскими сценариями. | UX-решение, учитывающее законодательные требования и бизнес-ограничения.                      |
+| 04 | **Кейс в разработке**          | —                                                                                                                       | —                                                                                                    | —                                                                                             |
+| 05 | **Кейс в разработке**          | —                                                                                                                       | —                                                                                                    | —                                                                                             |
 
 ---
 
-## Selected UX Case Studies
+## 01. Персонализация предложений
 
-### 01. [Project Name]
+**Сигнал**
 
-**[Digital Banking / Payments / Personal Finance]**
+На главной странице maib начали появляться персонализированные предложения. Пользователи с разным цифровым следом должны были видеть разные предложения — в зависимости от того, что им актуально в конкретный момент.
 
-A UX case study exploring how to improve [specific user experience or financial journey].
+**Цель**
 
-- **Challenge:** [Describe the user or business problem]
-- **Role:** [UX Designer / Product Designer]
-- **Process:** Research → Define → Ideate → Prototype → Test
-- **Tools:** Figma, FigJam, [Other tools]
-- **Outcome:** [Describe the result, insights, or impact]
+Повысить релевантность банковских коммуникаций и вероятность перехода по предложению.
 
-[View Case Study](#)
+**Задача**
 
----
+Разработать универсальную дизайн-систему для персонализированных промо-композиций. Она должна была поддерживать разные предложения, не превращаясь в набор несвязанных рекламных баннеров.
 
-### 02. [Project Name]
+**Подход**
 
-**[Fintech Product Type]**
+1. Разложила промо-контент на переменные элементы: текст, изображение, фон, нотификация и дополнительные акценты.
+2. Учла, что маркетинг формирует набор текстов и изображений, а юридическая команда согласует допустимые формулировки и визуальные материалы.
+3. Продумала правила сборки: пользователь получает не произвольный баннер, а подходящую комбинацию контента в зависимости от контекста.
+4. Проработала Edge cases: длинные заголовки, переносы строк, разные пропорции изображений, отсутствие отдельных элементов и несовпадение размеров контента с шаблоном.
 
-A project focused on [brief description of the product or experience].
+**Дизайнерское решение**
 
-- **Challenge:** [Describe the problem]
-- **Role:** [Your role]
-- **Process:** [Research methods, design process, validation]
-- **Tools:** Figma, Framer, [Other tools]
-- **Outcome:** [Describe the impact]
+Ключевой Trade-off — сохранить узнаваемость системы, не делая все предложения визуально одинаковыми.
 
-[View Case Study](#)
+Обычный рекламный баннер и персональная рекомендация решают разные задачи. Поэтому важно было визуально отделить рекомендательный паттерн от рекламного, сохранив при этом общую визуальную систему maib.
 
----
+**Результат**
 
-### 03. [Project Name]
+Система компонентов и правил для сборки персонализированных промо-композиций, рассчитанная на вариативный контент и разные сценарии отображения.
 
-**[Fintech Product Type]**
-
-An exploration of [product feature, user journey, or design challenge].
-
-- **Challenge:** [Describe the problem]
-- **Role:** [Your role]
-- **Process:** [Describe your approach]
-- **Tools:** Figma, [Other tools]
-- **Outcome:** [Describe the result]
-
-[View Case Study](#)
+**Метрики для оценки:** CTR, конверсия в целевое действие, MAU / WAU / DAU, влияние на LTV/CAC.
 
 ---
 
-## UX Toolkit
+## 02. Геймификация 11.11
 
-### Design & Prototyping
+**Сигнал**
 
-![Figma](https://img.shields.io/badge/Figma-Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![FigJam](https://img.shields.io/badge/FigJam-Workshop-9747FF?style=for-the-badge&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-Prototyping-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-Collaboration-FFD02F?style=for-the-badge&logo=miro&logoColor=black)
-![Adobe CC](https://img.shields.io/badge/Adobe_Creative_Cloud-Design-DA1F26?style=for-the-badge&logo=adobecreativecloud&logoColor=white)
+maib подключает партнёров, предложения которых доступны клиентам банка. С покупок у этих партнёров банк получает комиссию. Кампания 11.11 стала поводом использовать игровой сценарий для стимулирования покупок.
 
-### UX Methods
+**Цель**
 
-![UX Research](https://img.shields.io/badge/UX_Research-6C5CE7?style=for-the-badge)
-![Usability Testing](https://img.shields.io/badge/Usability_Testing-6C5CE7?style=for-the-badge)
-![User Flows](https://img.shields.io/badge/User_Flows-6C5CE7?style=for-the-badge)
-![Wireframing](https://img.shields.io/badge/Wireframing-6C5CE7?style=for-the-badge)
-![Prototyping](https://img.shields.io/badge/Prototyping-6C5CE7?style=for-the-badge)
-![Information Architecture](https://img.shields.io/badge/Information_Architecture-6C5CE7?style=for-the-badge)
-![Design Systems](https://img.shields.io/badge/Design_Systems-6C5CE7?style=for-the-badge)
-![Accessibility](https://img.shields.io/badge/Accessibility-A11Y-6C5CE7?style=for-the-badge)
+Увеличить GMV партнёров, подключённых через maib, и комиссионный доход банка.
 
-### Fintech
+**Задача**
 
-![Digital Banking](https://img.shields.io/badge/Digital_Banking-008C8C?style=for-the-badge)
-![Payments](https://img.shields.io/badge/Payments-008C8C?style=for-the-badge)
-![Personal Finance](https://img.shields.io/badge/Personal_Finance-008C8C?style=for-the-badge)
-![Financial UX](https://img.shields.io/badge/Financial_UX-008C8C?style=for-the-badge)
-![Mobile Banking](https://img.shields.io/badge/Mobile_Banking-008C8C?style=for-the-badge)
+Взять готовую игровую механику, адаптировать её под дизайн-систему maib и встроить в продуктовый сценарий, который мотивирует пользователя совершать покупки у партнёров.
 
-### Development & Handoff
+**Подход**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+1. В качестве основы использовала готовую игру: референс.
+2. Адаптировала визуальную систему под DS maib: компоненты, типографику, цвета и состояния.
+3. Перевела игровую механику в продуктовый сценарий: пользователь должен понимать, что он делает, какой прогресс получает и как это связано с предложениями партнёров.
+4. Связала игровую активность с бизнес-метрикой: не просто количество сыгранных раундов, а покупки и GMV партнёров.
 
----
+**Дизайнерский фокус**
 
-## Design Approach
+Главный Trade-off — не позволить игре стать самостоятельным развлечением, оторванным от коммерческой цели кампании.
 
-- **User-centered:** Understand users’ needs, behaviors, and pain points.
-- **Clarity:** Simplify complex financial information and interactions.
-- **Trust:** Design transparent and predictable experiences.
-- **Accessibility:** Create inclusive experiences for diverse users.
-- **Validation:** Test design decisions and iterate based on feedback.
-- **Impact:** Balance user needs with business objectives.
+Проверять здесь важно не только понятность игрового интерфейса, но и связь между игровым действием и следующим шагом: понимает ли пользователь, что делать после игры, видит ли ценность предложения и доходит ли до покупки.
+
+Поэтому DAU / MAU сами по себе не являются достаточным критерием успеха. Важны переходы к партнёрам, конверсия в покупку, GMV и комиссионный доход.
+
+**Результат**
+
+Игровой сценарий для кампании 11.11, адаптированный под DS maib и направленный на увеличение GMV партнёров.
+
+**Метрики:** GMV, количество покупок у партнёров, конверсия из игры в покупку, комиссионный доход, DAU / WAU / MAU.
 
 ---
 
-## Connect
+## 03. Релиз mia
 
-- **Portfolio:** [Your portfolio URL]
-- **LinkedIn:** [Your LinkedIn URL]
-- **Behance:** [Your Behance URL]
-- **Email:** [Your email]
+**Сигнал**
+
+Законодательство требует, чтобы кнопка mia была доступна и заметна пользователю. При этом у банка нет бизнес-интереса активно стимулировать использование сервиса.
+
+**Цель**
+
+Выполнить законодательное требование, не ухудшая основные банковские сценарии и не превращая интерфейс в рекламную площадку для mia.
+
+**Задача**
+
+Найти решение для обязательного элемента интерфейса, который должен быть заметным, но не должен перетягивать на себя внимание.
+
+**Подход**
+
+1. Рассматривала задачу через пользовательскую иерархию: какие действия на экране являются основными, а какие — дополнительными.
+2. Учитывала контекст размещения: кнопка должна оставаться доступной, но не конкурировать с приоритетными действиями пользователя.
+3. Разделила обязательную видимость элемента и активное продвижение сервиса — это не одно и то же.
+4. Учла Edge cases: разные состояния интерфейса, доступность элемента в пользовательском journey и соседство с другими важными действиями.
+
+**Дизайнерский Trade-off**
+
+Не скрывать кнопку и не делать её навязчивой.
+
+Задача не в том, чтобы максимизировать клики по mia, а в том, чтобы соблюсти требования и сохранить целостность банковского интерфейса.
+
+**Результат**
+
+UX-решение, которое учитывает обязательную доступность mia, бизнес-ограничения и визуальную иерархию интерфейса.
 
 ---
 
-Thanks for visiting my profile.
+## Дизайн-подход
+
+**Discovery**
+
+- Анализ задачи и продуктового контекста.
+- Формулирование гипотез и критериев успеха.
+- Исследование пользовательского journey.
+- Tree testing, First-click test, Diary study — выбор метода в зависимости от исследовательского вопроса.
+
+**Design**
+
+- User flows, прототипирование и проверка сценариев.
+- Дизайн-системы и промо-композиции.
+- In-app messaging и Nudge.
+- Проработка Edge cases и состояний интерфейса.
+
+**Delivery**
+
+- Acceptance criteria.
+- DoR — Definition of Ready.
+- DoD — Definition of Done.
+- Event taxonomy и source of truth.
+- Rollout и Sunset.
+
+**Продуктовый контекст**
+
+GMV, BNPL, MAU / WAU / DAU, LTV/CAC, DPD, KYC/AML, MMP, North Star Metric.
 
